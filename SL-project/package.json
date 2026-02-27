@@ -1,0 +1,29 @@
+{
+  "name": "sl-project",
+  "version": "1.0.0",
+  "description": "A full-stack web application that helps first-year college students discover the perfect clubs based on their interests using an AI-powered quiz system.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+  "backend": "cd backend && C:\\Users\\domba\\OneDrive\\Desktop\\c\\Project2\\.venv\\Scripts\\uvicorn server:app --reload --host 127.0.0.1 --port 8000",
+  "frontend": "cd frontend && npm start",
+  "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rickyhari/SL-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rickyhari/SL-project/issues"
+  },
+  "homepage": "https://github.com/rickyhari/SL-project#readme",
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
